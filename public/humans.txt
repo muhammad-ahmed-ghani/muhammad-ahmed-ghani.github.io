@@ -9,12 +9,13 @@ Hugging Face: https://huggingface.co/ahmedghani
 X: https://x.com/_ahmedghani
 
 /* SITE */
-Last update: 2026/10/13
+Last update: 2026/12/15
 Standards: HTML5, CSS3, ES2022, JSON-LD
 Components: React, Vite, three.js
 Hosting: GitHub Pages
 Domain: ahmedghani.com
 Agent summary: https://ahmedghani.com/llms.txt
+Agent full profile: https://ahmedghani.com/llms-full.txt
 
 /* EXPERTISE */
 - Generative AI, diffusion and flow-matching models

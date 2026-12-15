@@ -18,7 +18,8 @@ const KEY = 'd6ca8dca3dac4ba8426831b5b0460d57';
 const HOST = 'ahmedghani.com';
 const URLS = [
   'https://ahmedghani.com/',
-  'https://ahmedghani.com/imagineart-ml-team/',
+  'https://ahmedghani.com/llms.txt',
+  'https://ahmedghani.com/llms-full.txt',
 ];
 
 const keyUrl = `https://${HOST}/${KEY}.txt`;

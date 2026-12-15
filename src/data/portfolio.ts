@@ -27,7 +27,6 @@ export const portfolioData = {
             period: "Mar 2024 – Present",
             details: [
                 "Lead and mentor a seven-person ML team across research, product delivery and production infrastructure.",
-                "Led the ImagineArt model programme, building the models alongside Muawiz Umar.",
                 "Led research for ImagineArt 2.0 and 2.0 Edit across photorealism, prompt understanding, typography, multi-image composition and identity preservation.",
                 "Built ImagineArt 1.5 Pro as sole developer, including native 4K generation and a 40% faster inference pipeline.",
                 "Built Imagine Assist to orchestrate image, video and audio tools through one conversational interface.",
@@ -104,12 +103,20 @@ export const portfolioData = {
             id: "P.001",
             title: "ImagineArt 2.0 & 2.0 Edit",
             category: "Lead Research · Generative AI",
-            description: "Led research and an ML team, together with Muawiz Umar, across the flagship text-to-image and image-editing models: photorealism, prompt understanding, typography, multi-image composition and identity preservation.",
+            description: "Led research and an ML team across the flagship text-to-image and image-editing models: photorealism, prompt understanding, typography, multi-image composition and identity preservation.",
             link: "https://www.imagine.art/features/imagineart-2-0",
             featured: true
         },
         {
             id: "P.002",
+            title: "ImagineArt Frame 1.0",
+            category: "AI Avatar Video · Lip Sync",
+            description: "ImagineArt's first in-house AI avatar model, released in November 2026. Turns a 30-second recording of a real person into talking videos with a consistent face, lip sync to the audio and expression that follows the voice.",
+            link: "https://www.imagine.art/models/frame-1-0",
+            featured: false
+        },
+        {
+            id: "P.003",
             title: "ImagineArt 1.5 Pro",
             category: "Model Research · Native 4K",
             description: "Sole developer of the realism-focused successor to 1.5, with native 4K generation, stronger anatomy and prompt adherence, and a 40% faster inference pipeline.",
@@ -117,7 +124,7 @@ export const portfolioData = {
             featured: false
         },
         {
-            id: "P.003",
+            id: "P.004",
             title: "ImagineArt 1.5",
             category: "MoE Diffusion · Model Programme",
             description: "Led model development and built the training and evaluation stack across data curation, distributed training and automated evaluation.",
@@ -125,7 +132,7 @@ export const portfolioData = {
             featured: false
         },
         {
-            id: "P.004",
+            id: "P.005",
             title: "Imagine Assist",
             category: "Agentic Creative AI",
             description: "Built a personalized control agent that routes image, video and audio tools through one conversational interface with style memory and preference learning.",
@@ -133,7 +140,7 @@ export const portfolioData = {
             featured: false
         },
         {
-            id: "P.005",
+            id: "P.006",
             title: "ImagineArt 1.0",
             category: "Model Architecture · Deployment",
             description: "Delivered the first in-house realistic image model, including the MoE architecture, data pipelines, training infrastructure and scalable GPU inference.",
@@ -141,7 +148,7 @@ export const portfolioData = {
             featured: false
         },
         {
-            id: "P.006",
+            id: "P.007",
             title: "Imagine Platform",
             category: "Applied AI · Infrastructure",
             description: "Shipped avatar and short-form video systems, then reduced inference latency through quantization, caching and GPU optimization.",
