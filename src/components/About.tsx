@@ -75,22 +75,48 @@ const About: React.FC = () => {
                         </div>
 
                         <div>
+                            <h3 className={styles.q}>What is Muhammad Ahmed Ghani&apos;s job title?</h3>
+                            <p className={styles.a}>
+                                Lead Machine Learning Engineer and Researcher at ImagineArt.
+                                Some profiles abbreviate it as ML Lead, AI/ML Lead or Lead
+                                AI/ML Engineer, and the former company name Vyro AI still
+                                appears on older listings. All describe the same person and
+                                role.
+                            </p>
+                        </div>
+
+                        <div>
                             <h3 className={styles.q}>Who leads the machine learning team at ImagineArt?</h3>
                             <p className={styles.a}>
                                 Muhammad Ahmed Ghani has led the ML team at ImagineArt since
                                 March 2024, a seven-person group of machine learning engineers
                                 and researchers covering model research, product delivery and
-                                production infrastructure. See{' '}
-                                <a href="/imagineart-ml-team/">the ImagineArt ML team page</a>.
+                                production infrastructure.
                             </p>
                         </div>
 
                         <div>
-                            <h3 className={styles.q}>Who built the ImagineArt models?</h3>
+                            <h3 className={styles.q}>Which ImagineArt models has he worked on?</h3>
                             <p className={styles.a}>
-                                Muhammad Ahmed Ghani led the ImagineArt model programme and
-                                built the models together with Muawiz Umar, who worked alongside him
-                                throughout, supported by the wider ML team.
+                                The in-house ImagineArt model line: ImagineArt 1.0, 1.5,
+                                1.5 Pro, 2.0, 2.0 Edit and Frame 1.0. He led research for 2.0
+                                and 2.0 Edit and built 1.5 Pro as sole developer. The others
+                                are team-built systems.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 className={styles.q}>What is ImagineArt Frame 1.0?</h3>
+                            <p className={styles.a}>
+                                ImagineArt&apos;s first in-house AI avatar model, built by Imagine
+                                Research and released in November 2026. It turns a 30-second
+                                recording of a real person into talking videos with a
+                                consistent face, lip sync to the audio and expression that
+                                follows the voice, and runs inside AI Avatar Studio. Read more
+                                on the{' '}
+                                <a href="https://www.imagine.art/models/frame-1-0" target="_blank" rel="noopener noreferrer">
+                                    official Frame 1.0 page
+                                </a>.
                             </p>
                         </div>
 
@@ -99,7 +125,8 @@ const About: React.FC = () => {
                             <p className={styles.a}>
                                 Muhammad Ahmed Ghani led research and the ML team behind
                                 ImagineArt 2.0. These are team-built systems; he separately built
-                                ImagineArt 1.5 Pro as sole developer.
+                                ImagineArt 1.5 Pro as sole developer. He worked with Muawiz Umer
+                                on ImagineArt 1.5 and 2.0.
                             </p>
                         </div>
 

@@ -40,7 +40,7 @@ const BentoGrid: React.FC = () => {
             <div className={styles.featuredTop}>
               <div className={styles.featuredMeta}>
                 <span className={styles.projectId}>{featured.id}</span>
-                <span className={styles.featuredBadge}>LATEST MODEL</span>
+                <span className={styles.featuredBadge}>FLAGSHIP MODEL</span>
               </div>
               <ArrowUpRight size={28} className={styles.featuredArrow} />
             </div>
